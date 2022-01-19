@@ -41,7 +41,7 @@
     * I can filter by city. See Puzzles in my city.
         * So that I initiate a puzzle swap request if I like a puzzle that I see
 
-### Create Servers
+### Create Puzzles
 * As a logged in user, I want to be able to create new puzzles. I can do so by clicking the “+” for registering a puzzle that I own:
     * I can choose a name for puzzle and more than one image - choosing one image as the thumbnail.
     * I can specify the piece-count of the puzzle, as well as a description.
