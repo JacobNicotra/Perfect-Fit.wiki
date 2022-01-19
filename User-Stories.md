@@ -64,63 +64,64 @@
 
 ***
 
-# SwapRequests
+# Swap Requests
 
-## Viewing Channels 
-* As a logged in and authorized user, I can view channels on servers I own and am a part of.
-    * When I am on a server’s page, I can view all of the channels within that server.
- 	* I can navigate to an individual channel and see the messages within it.
- 		* So that I can see message and where best to chat for the topic I am interesting in.
-
-
+## Viewing Swap Requests 
+* As a logged in and authorized user, I can view swap requests that have been made to me as well as ones which I have initiated.
+    * When I am on a SwapRequest's page, I can view the details about it, as well as wether it was accepted or not.
+ 	* I can accept a swap request made to me, or change the details and send back to the other user for confirmation.
+ 		* So that another user and I can swap two puzzles. To do so, I have to confirm the time, location, and the puzzle I wish to give. 
 
 
-## Creating Channels
-* As a logged in and authorized user, I can create channels on any server I own.
-		* When I click the new channel button, I can name and create a new channel.
- 			* So that I can create channels of separate topics.
 
-## Updating Channels
-* As a logged in and authorized user, I can update the name of a channel on a server I own.
- 	* When I click the edit button of a specific channel:
-		* I can change the name of the channel to better fit what actually happens in there.
 
-## Deleting Channels
-* As a logged in and authorized user, I can delete a channel on a server I own.
-    * When I click the delete button of a channel, it prompts for confirmation.
- 	* Clicking delete removes the channel and all messages within it.
-	* So that channels which are no longer necessary can be removed. 
+## Creating Swap Requests
+* As a logged in and authorized user, I can create Swap Requests to another user.
+		* When I click the new sap request button, I can name and create a new swap request.
+ 			* So that I trade puzzles.
+
+## Updating Swap Requests
+* As a logged in and authorized user, I can update the details of a swap request which I have made.
+ 	* When I click the edit button of a specific swap request:
+		* I can change the name time, location, puzzle to give and get, and/or  message.
+                      * So I can ensure that I swap what I want.
+
+## Deleting Swap Requests
+* As a logged in and authorized user, I can revoke a request which I have initiated.
+    * When I click the revoke button of a request, it prompts for confirmation.
+ 	* Clicking confirmation removes the request for myself and the user on the other end.
+	     * So that I can cancel the puzzle exchange. 
 
 ***
 
-# Live Chat
-## Create A Message
-* As a logged in User, I want to be able to post a Message with a input field in the channel I'm in
-  * When I'm on the `/channels/:serverId/:channelId` page 
-    * I can write and submit a new Message
-      * So that I can share my Message
-## View Message
-* As a logged in User, I want to be able to view any message in a individual channel
-  * When I'm on the `/channels/:serverId/:channelId`
-    * I can view all the past messages by scrolling up and the messages go in latest to oldest order
-      * So that I can read others recent messages
-## Delete Message
-* As a logged in User, I want to be able to delete a message I posted with a modal
-  * When I am on the `/channels/:serverId/:channelId` I can go to my message and delete it
-      * So that I can read and I can delete the message
+# Puzzle Reviews
+## Create A Review
+* As a logged in User, I want to be able to post a review on a puzzle which I own.
+  * When I'm on the ```/puzzles/:puzzleId``` page
+    * I can write and submit a new review, specifying a difficulty rating, and leaving an optional description
+      * So that I can share my experience with that puzzle with other puzzlers
+
+## View Review
+* As a logged in User, I want to be able to view any review of a puzzle
+  * When I'm on the ```/puzzle/:puzzleId/``` page
+    * I can view all the past reviews as well as see the difficulty rating next to the puzzle title
+      * So that I can decide if I want that puzzle
+
+## Delete Review
+* As a logged in User, I want to be able to delete a review I posted
+  * When I am on the ```/puzzles/:puzzleId/``` page, I can go to my review and delete it
+      * So that I retract my review of the puzzle. The difficulty rating will also be updated properly
 ***
-# Reactions
-## Get Reactions:
-* As a logged in user, I want to be able to see the reactions on a message.
-  * When I'm on the `/channels/:serverId/:channelId` page:
-    * I can see all Reactions on a message
-## Post a Reaction
-* As a logged in User, I want to be able to Post a Reaction to a message
-  * When I am on the `/channels/:serverId/:channelId` page:
-      * I can click a messages `+` symbol to add a reaction to a specific message
-## Delete a Reaction
-* As a logged in User, I want to be able to Delete a Reaction to a message I've posted
-  * When I am on the `/channels/:serverId/:channelId` page:
-      * I can click on the reaction I've posted to Delete a reaction
+
+# Previous Owners
+## Get Previous Owners:
+* As a logged in user, I want to be able to see the previous owners of a puzzle.
+  * When I'm on the ```/puzzles/:puzzleId``` page:
+    * I can see all the previous owners of a puzzle 
+
+## Post a Previous Owners
+* As a logged in User, when I create a puzzle, or swap for it, I am automatically added to the previous owners list for that puzzle
+  * So other users can see that I once owned this puzzle
+
 ***
 
