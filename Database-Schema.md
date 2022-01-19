@@ -22,7 +22,7 @@
 | id          | int          | not null, primary key |
 | title       | string(100)  | not null              |
 | userId | int         |    not null, foreign key         |
-| cityId | int         |    not null, foreign key         |
+| cityId | int         |    foreign key         |
 | pieceCount | int         |             |
 | image | text         |               |
 | description      | text          |  |
