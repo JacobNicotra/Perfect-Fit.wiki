@@ -1,5 +1,4 @@
-![db_diagram](/otherMaterials/db_diagram.jpeg)
-
+[![Screen-Shot-2022-01-18-at-7-34-28-PM.png](https://i.postimg.cc/7L7KJGxX/Screen-Shot-2022-01-18-at-7-34-28-PM.png)](https://postimg.cc/bGyxKvS2)
 ## Users
 
 | Column name    | Data Type     | Details               |
