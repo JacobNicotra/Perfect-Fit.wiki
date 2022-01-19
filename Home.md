@@ -12,6 +12,10 @@ List of user stories for each feature and their respective acceptance criteria
 
 Schema of the PostgresQL database
 
+## [Wireframes](./wireframes)
+
+Wireframes of website
+
 ## [API Routes](./API-routes)
 
 API routes that will be used by the frontend routes for accessing the database from the backend
