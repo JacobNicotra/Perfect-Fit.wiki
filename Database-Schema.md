@@ -1,4 +1,4 @@
-[![Screen-Shot-2022-01-18-at-7-34-28-PM.png](https://i.postimg.cc/7L7KJGxX/Screen-Shot-2022-01-18-at-7-34-28-PM.png)](https://postimg.cc/bGyxKvS2)
+[![db-diagram.png](https://i.postimg.cc/k5rFQPF7/db-diagram.png)](https://postimg.cc/VJRCwTVh)
 ## Users
 
 | Column name    | Data Type     | Details               |
@@ -18,25 +18,13 @@
 |-------------|--------------|-----------------------|
 | id          | int          | not null, primary key |
 | title       | string(100)  | not null              |
+| userId | int         |    not null, foreign key         |
 | pieceCount | int         |             |
 | image | text         |               |
 | description      | text          |  |
 
 
 * `userId` references `Users` table
-
-
-## PuzzleInstances 
-
-| Column name | Data Type    | Details               |
-|-------------|--------------|-----------------------|
-| id          | int          | not null, primary key |
-| userId | int         |    not null, foreign key         |
-| puzzleId | int         |    not null, foreign key           |
-
-
-* `userId` references `Users` table
-* `puzzleId` references `Puzzles` table
 
 
 ## SwapRequests
@@ -64,6 +52,27 @@
 | rating      | int       | not null |
 | description      | text       | |
 
+* `userId` references `Users` table
+* `puzzleId` references `Puzzles` table
+
+
+## Images
+
+| Column name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | int       | not null, primary key |
+| puzzleId      | int       | not null, foreign key |
+
+* `puzzleId` references `Puzzles` table
+
+
+## PreviousOwners
+
+| Column name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | int       | not null, primary key |
+| userId      | int       | not null, foreign key |
+| puzzleId      | int       | not null, foreign key |
 
 * `userId` references `Users` table
 * `puzzleId` references `Puzzles` table
