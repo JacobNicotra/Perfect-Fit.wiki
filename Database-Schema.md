@@ -1,4 +1,6 @@
 [![db-diagram.png](https://i.postimg.cc/k5rFQPF7/db-diagram.png)](https://postimg.cc/VJRCwTVh)
+
+
 ## Users
 
 | Column name    | Data Type     | Details               |
@@ -7,9 +9,10 @@
 | username       | string(255)   | not null, unique      |
 | email          | string(255)   | not null, unique      |
 | hashedPassword | string.binary | not null              |
-| city | string(255) |              |
+| cityId | int |     foreign key           |
 | authority | int |              |
 
+* `cityId` references `Cities` table
 
 
 ## Puzzle
@@ -19,12 +22,16 @@
 | id          | int          | not null, primary key |
 | title       | string(100)  | not null              |
 | userId | int         |    not null, foreign key         |
+| cityId | int         |    not null, foreign key         |
 | pieceCount | int         |             |
 | image | text         |               |
 | description      | text          |  |
 
 
+
 * `userId` references `Users` table
+* `cityId` references `Cities` table
+
 
 
 ## SwapRequests
@@ -35,6 +42,7 @@
 | userId       | int      | not null, foreign key        |
 | givePuzzleInstanceId    | int       | not null, foreign key |
 | getPuzzleInstanceId    | int       | not null, foreign key |
+| message    | text       | |
 
 
 * `userId` references `Users` table
@@ -76,3 +84,11 @@
 
 * `userId` references `Users` table
 * `puzzleId` references `Puzzles` table
+
+## Cities
+
+| Column name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | int       | not null, primary key |
+| title      | string(100)       | not null |
+
