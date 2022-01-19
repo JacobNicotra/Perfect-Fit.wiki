@@ -1,4 +1,5 @@
-![db_diagram](/otherMaterials/db_diagram.png?raw=true)
+![db_diagram](/otherMaterials/db_diagram.jpeg)
+
 ## Users
 
 | Column name    | Data Type     | Details               |
